@@ -16,4 +16,4 @@ jobs:
           java-version: '17'
           distribution: 'temurin'
       - name: build with gradle
-        run: ./gradlew assembleDebug
+        run gradlew assembleDebug
